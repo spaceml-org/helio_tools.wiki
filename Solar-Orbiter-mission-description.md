@@ -40,4 +40,4 @@ The EUI instrument uses the FITS format for data products.
 All Solar Orbiter data can be downloaded at: https://soar.esac.esa.int/soar/
 
 ## Mission Website
-For more information about the mission and each instrument, see: https://science.nasa.gov/mission/solar-orbiter/
+For more information about the mission and the individual instruments, see: https://science.nasa.gov/mission/solar-orbiter/
