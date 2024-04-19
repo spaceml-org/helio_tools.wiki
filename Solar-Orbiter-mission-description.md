@@ -7,13 +7,13 @@ Launched in February 2020, the Solar Orbiter mission aims to capture images of t
 
 ## Instruments
 The mission is equipped with six remote-sensing instruments and four sets of in-situ instruments, allowing combined studies to answer still unsolved questions about our Sun.
-#### In-situ instruments:
+#### In-situ instruments
 * EPD: Energetic Particle Detector
 * MAG: Magnetometer
 * RPW: Radio and Plasma Waves
 * SWA: Solar Wind Plasma Analyser
 
-#### Remote-sensing instruments:
+#### Remote-sensing instruments
 * EUI: Extreme Ultraviolet Imager
 * Metis: Coronagraph
 * PHI: Polarimetric and Helioseismic Imager
