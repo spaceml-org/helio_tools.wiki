@@ -22,7 +22,7 @@ Source: https://aia.lmsal.com/public/instrument.htm
 ### EVE (Extreme Ultraviolet Variability Experiment)
 The EVE instrument measures spectral irradiance in the EUV with high spectral resolution, temporal cadence, and precision. This is particular important for variability estimations on small time scales which can have an impact on Earth and its surrounding environment. 
 The instrument is split into the subsystem consisting of the:
-* MEGS (Multiple Euv Grating Spectrograph),
+* MEGS (Multiple EUV Grating Spectrograph),
 * ESP (EUV SpectroPhotometer) and,
 * the EEB (EVE Electronics Box).
  
