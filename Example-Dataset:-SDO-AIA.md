@@ -31,7 +31,8 @@ The instrument is split into the subsystem consisting of the:
 * Level 1: Dark and flat field corrected and flipped such that solar north is pointed up
 * Level 1.5: S/C residual roll removed (aligning) and fits keyword updates
 
-### Data Access
+## Data Access
 SDO dataproducts can be downloaded from the JSOC website: http://jsoc.stanford.edu/
 
+## Mission Website
 For more information about the SDO mission, see: https://sdo.gsfc.nasa.gov/
