@@ -28,7 +28,7 @@ The instrument is split into the subsystem consisting of the:
  
 ### Processing Levels for AIA and HMI
 * Level 0: raw images with a resolution of 4096x4096
-* Level 1: Dark and flat field corrected and flipped such that solar north is pointed up
+* Level 1: Dark and flat field corrected and flipped such that solar observation are rotated north up
 * Level 1.5: S/C residual roll removed (aligning) and fits keyword updates
 
 ## Data Access
