@@ -29,6 +29,13 @@ The HRIs are used to provide high spatial and temporal resolution observations a
 #### Full Sun Imager (FSI)
 For combined full-sun observations the FSI instruments covers the two EUV channels in **174 Å** and **304 Å**. This enables in addition to the small scale observations a more global view on the Sun from the higher chromosphere to the low corona. The FOV is given by 3.8°×3.8°, corresponding to $(14.3 R⊙)^2$ at 1 AU and $(4.0 R⊙)^2$ at perihelion.
 
+### EUI Data products
+The EUI instrument uses the FITS format for data products. 
+* Level 0: Raw data
+* Level 1: Engineering data
+* Level 2: Science data products
+* Level 3: Higher level data products (compatible for JHelioviewer)
+
 ## Data Access
 All Solar Orbiter data can be downloaded at: https://soar.esac.esa.int/soar/
 
